@@ -2,7 +2,7 @@
 MonstarLab报价中心，不同产品根据功能模块，生成公司报价单供用户支付。
 
 ## 语言与库
-vue karma nightwatch bulma lodash
+vue karma nightwatch element lodash
 
 ## 前端规范
 设计语言统一
